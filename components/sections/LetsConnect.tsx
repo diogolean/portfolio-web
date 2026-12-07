@@ -99,6 +99,18 @@ export default function LetsConnect() {
         >
           [ /llms.txt ]
         </a>
+        <a
+          href="/privacy"
+          className="font-mono text-[10px] tracking-[0.12em] text-neutral-600 transition-colors hover:text-emerald-400 focus-visible:text-emerald-400 focus-visible:outline-none"
+        >
+          [ /privacy ]
+        </a>
+        <a
+          href="/terms"
+          className="font-mono text-[10px] tracking-[0.12em] text-neutral-600 transition-colors hover:text-emerald-400 focus-visible:text-emerald-400 focus-visible:outline-none"
+        >
+          [ /terms ]
+        </a>
       </nav>
     </section>
   );
